@@ -63,7 +63,48 @@ main {
     gap: 20px;
 }
 
+.dropdown {
+    position: relative;
+}
 
+.site-header .dropdown-menu {
+    display: none;
+    flex-direction: column;
+    gap: 0;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: white;
+    width: 200px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    z-index: 1000;
+}
+
+.dropdown-menu li {
+    margin: 0;
+    padding: 0;
+}
+
+.dropdown-menu li a {
+    display: block;
+    padding: 9px 12px;
+    color: #4763a5;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.dropdown-menu li a:hover {
+    background-color: #4763a5;
+    color: white;
+}
+
+.site-header .dropdown:hover .dropdown-menu,
+.site-header .dropdown:focus-within .dropdown-menu {
+    display: flex;
+}
 /*--------Welcome page -------*/
 
 main h2 {
@@ -289,6 +330,14 @@ img {
     gap: 12px;
 }
 
+.attraction {
+    scroll-margin-top: 90px;
+}
+
+.day-trips {
+    scroll-margin-top: 90px;
+}
+
 .swapped{
     grid-template-columns: 1fr 2fr;
     grid-template-rows: 280px 400px;
@@ -398,6 +447,10 @@ img {
 }
 
 /*----------sevices----------*/
+#accomodation, #food, #transport, #services {
+    margin-top: 50px;
+}
+
 .services-menu {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -426,13 +479,15 @@ img {
     width: 100%;
     border-collapse: collapse;
     text-align: left;
-    background-color: whitesmoke;
+    background-color: rgb(245, 250, 255);
+    border: 1px solid gray;
+    font-size: 0.9em;
 }
 
 .table-areas th {
     background-color: #4763a5;
     color: white;
-    padding: 15px;
+    padding: 8px;
     font-weight: bold;
 }
 
@@ -443,17 +498,22 @@ img {
     line-height: 1.5;
 }
 
+.table-areas td:first-child{
+    font-weight: bold;
+}
+
 .accomodation-cards {
     display: grid;
-    grid-template-columns: 1fr 1.5fr;
+    grid-template-columns: 1fr 2fr;
     gap: 10px;
     margin-top: 25px;
+    padding: 5px;
 }
 
 .official-tourism-website, .tourist-tax {
     border: 1px solid #4763a5;
     border-radius: 10px;
-    padding: 20px;
+    padding: 3px 15px 15px;
     background-color: #f7f8fc;
 }
 
@@ -509,6 +569,10 @@ img {
     padding: 12px 0;
 }
 
+.transport-option details:last-of-type {
+    border-bottom: none;
+}
+
 .transport-option summary {
     font-weight: bold;
     cursor: pointer;
@@ -525,6 +589,20 @@ img {
     margin: 35px 0;
 }
 
+.tourist-services-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 30px;
+    margin: 30px;
+}
+
+.tourist-services-column {
+    padding: 20px;
+}
+
+.tourist-service-column + .tourist-service-column { 
+    border-left: 1px solid black;
+}
 
 /*----------contact----------*/
 .emergency-banner {
@@ -685,6 +763,36 @@ img {
     .santefisio-gallery {
         grid-template-columns: repeat(2, 1fr);
     }
+
+    .services-menu{
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .food-grid{
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .transport-option {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .transport-option img {
+        height: 250px;
+    }
+
+     .tourist-services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-attraction {
+        grid-template-columns: 1fr 2fr;
+        grid-template-rows: 180px 180px;
+        grid-template-areas:
+            "top vertical"
+            "bottom vertical";
+        gap: 10px;
+    }
 }
 
 @media (max-width: 600px) {
@@ -724,4 +832,62 @@ img {
     .santefisio-gallery {
         grid-template-columns: 1fr;
     }
+
+    .accomodation-cards{
+        grid-template-columns: 1fr;
+    }
+
+    .food-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .tourist-services-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .tourist-services-column {
+        padding: 0;
+    }
+
+    .tourist-services-column + .tourist-services-column {
+        border-left: none;
+        border-top: 1px solid #d5dbea;
+        padding-top: 25px;
+    }
+
+    .gallery-attraction,
+    .gallery-attraction.swapped,
+    .gallery-attraction.marina,
+    .gallery-attraction.swapped.marina {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .gallery-attraction img {
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+    }
+
+    .gallery-attraction .vertical-photo {
+        height: auto;
+        aspect-ratio: 2/3;
+    }
+
+    .destinations-grid {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "nora"
+            "villasimius"
+            "barumini"
+            "carloforte";
+    }
+
+    .emergency-grid,
+        .institutions-grid {
+            grid-template-columns: 1fr;
+        }
+
 }

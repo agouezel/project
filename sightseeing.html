@@ -11,12 +11,57 @@
         <h1><a href="index.html">Cagliari</a></h1>
         <nav>
             <ul>
-                <li><a href="index.html">Welcome</a></li>
-                <li><a href="news.html">News</a></li>
-                <li><a href="history.html">History</a></li>
-                <li><a href="sightseeing.html">Sightseeing</a></li>
-                <li><a href="services.html">Services</a></li>
-                <li><a href="contact.html">Contact</a></li>
+                <li class="dropdown">
+                    <a href="index.html">Welcome</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="index.html#intro">Welcome to Cagliari</a></li>
+                        <li><a href="index.html#gallery">Gallery</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="news.html">News</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="news.html#news">Latest news</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="history.html">History</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="history.html#timeline">History of the city of Cagliari</a></li>
+                        <li><a href="history.html#santefisio">Sant'Efisio</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="sightseeing.html">Sightseeing</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="sightseeing.html#castello">Castello</a></li>
+                        <li><a href="sightseeing.html#bastione">Bastione</a></li>
+                        <li><a href="sightseeing.html#amphitheatre">Roman Amphitheatre</a></li>
+                        <li><a href="sightseeing.html#marina">Marina District and Via Roma</a></li>
+                        <li><a href="sightseeing.html#poetto">Poetto Beach</a></li>
+                        <li><a href="sightseeing.html#molentargius">Park of Molentargius-Saline</a></li>
+                        <li><a href="sightseeing.html#daytrips">Day trips from Cagliari</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="services.html">Services</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="services.html#accomodation">Accomodation</a></li>
+                        <li><a href="services.html#food">Restaurants and Local Food</a></li>
+                        <li><a href="services.html#transport">Public transport</a></li>
+                        <li><a href="services.html#services">Tourist and Local Services</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="contact.html">Contact</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="contact.html#emergency">Emergency &amp; Health</a></li>
+                        <li><a href="contact.html#institutions">Institutions &amp; Local Services</a></li>
+                        <li><a href="contact.html#message">Send Us a Message</a></li>
+                        <li><a href="contact.html#faq">Frequently Asked Questions</a></li>
+
+                    </ul>
+                </li>
             </ul>
         </nav>
     </header>
@@ -29,7 +74,7 @@
             from its historic districts and ancient monuments
             to its beaches and natural landscapes.
         </p>
-        <section class = "attraction">
+        <section class = "attraction" id="castello">
             <h3>Castello District</h3>
             <div class ="gallery-attraction">
                 <img class="photo-1" src="images/castello1.jpg" alt="Castello picture 1">
@@ -53,7 +98,7 @@
             </div>
         </section>
 
-        <section class = "attraction">
+        <section class = "attraction" id = "bastione">
             <h3>Bastione di Saint Remy</h3>
             <div class ="gallery-attraction swapped">
                 <img class="photo-1" src="images/bastione1.jpeg" alt="Bastione picture 1">
@@ -75,7 +120,7 @@
             </div>
         </section>
 
-        <section class = "attraction">
+        <section class = "attraction" id = "amphitheatre">
             <h3>Roman Amphiteathre</h3>
             <div class ="gallery-attraction">
                 <img class="photo-1" src="images/anfiteatro1.jpg" alt="Anfiteatro picture 1">
@@ -100,7 +145,7 @@
             </div>
         </section>
 
-        <section class = "attraction">
+        <section class = "attraction" id = "marina">
             <h3>Marina District and Via Roma</h3>
             <div class ="gallery-attraction swapped marina">
                 <img class="photo-1" src="images/marina1.jpeg" alt="Marina picture 1">
@@ -121,7 +166,7 @@
             </div>
         </section>
 
-        <section class = "attraction">
+        <section class = "attraction" id = "poetto">
             <h3>Poetto Beach</h3>
             <div class ="gallery-attraction poetto">
                 <img class="photo-1" src="images/poetto2.jpg" alt="Poetto picture 1">
@@ -142,7 +187,7 @@
             </div>
         </section>
 
-        <section class = "attraction">
+        <section class = "attraction" id = "molentargius">
             <h3>Park of Molentargius-Saline</h3>
             <div class ="gallery-attraction swapped">
                 <img class="photo-1" src="images/molentargius1.jpg" alt="Molentargius picture 1">
@@ -164,7 +209,7 @@
             </div>
         </section>
 
-        <section class="day-trips">
+        <section class="day-trips" id = "daytrips">
             <h2>Beyond the capital: discover Sardinia on day trips from Cagliari</h2>
             <div class="destinations-grid">
                 <article class="card destination nora">
