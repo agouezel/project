@@ -610,7 +610,7 @@ img {
     padding: 20px;
 }
 
-.tourist-service-column + .tourist-service-column { 
+.tourist-services-column + .tourist-services-column { 
     border-left: 1px solid black;
 }
 
@@ -769,7 +769,6 @@ img {
         height: 300px;
     }
 
-    /* History : passe la galerie des 12 costumes de 4 à 2 colonnes */
     .santefisio-gallery {
         grid-template-columns: repeat(2, 1fr);
     }
