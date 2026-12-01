@@ -152,9 +152,13 @@ img {
 .news-list {
     flex: 3;
 }
-
-.events {
+.sidebar {
     flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 30px; /* space between the two sections */
+}
+.events {
     background-color: #f2f2f2;
     padding: 20px;
     border-radius: 6px;
@@ -753,7 +757,7 @@ img {
         flex-direction: column-reverse;
     }
 
-    .events {
+    .sidebar {
         width: 100%;
     }
     .santefisio-intro,
