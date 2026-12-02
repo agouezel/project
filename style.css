@@ -172,6 +172,7 @@ img {
 
 .events li {
     padding-bottom: 12px;
+    padding-left: 10px;
     margin-bottom: 12px;
     text-align: left;
     border-bottom: 1px solid #ccc;   /* separates the events */
@@ -238,6 +239,22 @@ img {
 .news-text summary:hover,
 .faq-item summary:hover {
     text-decoration: underline;
+}
+
+.events li[data-category="sport"]{
+    border-left: 5px solid #d9534f;
+}
+
+.events li[data-category="entertainment"] {
+    border-left: 5px solid #8e63b5;
+}
+
+.events li[data-category="culture"] {
+    border-left: 5px solid #47a584;
+}
+
+.events li[data-category="food"] {
+    border-left: 5px solid #e6a23c;
 }
 
 /*-------------history----------------*/
