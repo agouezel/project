@@ -5,18 +5,67 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Cagliari – Services</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Lato:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="images/favicon.jpg">
 </head>
 <body>
     <header class="site-header">
         <h1><a href="index.html">Cagliari</a></h1>
         <nav>
             <ul>
-                <li><a href="index.html">Welcome</a></li>
-                <li><a href="news.html">News</a></li>
-                <li><a href="history.html">History</a></li>
-                <li><a href="sightseeing.html">Sightseeing</a></li>
-                <li><a href="services.html">Services</a></li>
-                <li><a href="contact.html">Contact</a></li>
+                <li class="dropdown">
+                    <a href="index.html">Welcome</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="index.html#intro">Welcome to Cagliari</a></li>
+                        <li><a href="index.html#gallery">Gallery</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="news.html">News</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="news.html#news">Latest news</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="history.html">History</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="history.html#timeline">History of the city of Cagliari</a></li>
+                        <li><a href="history.html#santefisio">Sant'Efisio</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="sightseeing.html">Sightseeing</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="sightseeing.html#castello">Castello</a></li>
+                        <li><a href="sightseeing.html#bastione">Bastione</a></li>
+                        <li><a href="sightseeing.html#amphitheatre">Roman Amphitheatre</a></li>
+                        <li><a href="sightseeing.html#marina">Marina District and Via Roma</a></li>
+                        <li><a href="sightseeing.html#poetto">Poetto Beach</a></li>
+                        <li><a href="sightseeing.html#molentargius">Park of Molentargius-Saline</a></li>
+                        <li><a href="sightseeing.html#daytrips">Day trips from Cagliari</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="services.html">Services</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="services.html#accomodation">Accomodation</a></li>
+                        <li><a href="services.html#food">Restaurants and Local Food</a></li>
+                        <li><a href="services.html#transport">Public transport</a></li>
+                        <li><a href="services.html#services">Tourist and Local Services</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="contact.html">Contact</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="contact.html#emergency">Emergency &amp; Health</a></li>
+                        <li><a href="contact.html#institutions">Institutions &amp; Local Services</a></li>
+                        <li><a href="contact.html#message">Send Us a Message</a></li>
+                        <li><a href="contact.html#faq">Frequently Asked Questions</a></li>
+
+                    </ul>
+                </li>
             </ul>
         </nav>
     </header>
@@ -32,22 +81,22 @@
                 some useful information to help you organise your stay and make the most of your time in Cagliari.
             </p>
             <nav class="services-menu">
-                <a href="#accomodation">Accomodation</a>
+                <a href="#accommodation">accommodation</a>
                 <a href="#food">Restaurants and Local Food</a>
                 <a href="#transport">Public Transport</a>
                 <a href="#services">Tourist and Local Services</a>
             </nav>
         </section>
 
-        <section id="accomodation">
-            <h2>Accomodation</h2>
+        <section id="accommodation">
+            <h2>Accommodation</h2>
             <p> Cagliari offers several types of accommodation to suit different budgets and travel needs.
                 Visitors can choose between hotels, bed and breakfasts, guesthouses and holiday apartments.
                 Some accommodation is located in the historic centre, close to the main attractions, while
                 other options can be found in quieter residential areas or near the sea.
             </p>
-            <h4>Types of accommodation</h4>
-            <ul class ="accomodation-list">
+            <h3>Types of accommodation</h3>
+            <ul class ="accommodation-list">
                 <li>
                     <strong> Hotels </strong>
                     <p> Hotels are available in different categories and price ranges throughout Cagliari. Many
@@ -81,8 +130,8 @@
                     </p>
                 </li> 
             </ul>
-            <div class ="accomodation-choice">
-                <h4> Choosing the right area </h4>
+            <div class ="accommodation-choice">
+                <h3> Choosing the right area </h3>
                 <p> Each neighbourhood of Cagliari has a different atmosphere. The best area depends on whether you prefer history,
                     nightlife, local life or the beach.
                 </p>
@@ -129,7 +178,7 @@
                         <td> Less central than the historic districts, so public transport or more walking may be needed </td>
                     </tr>
                     <tr>
-                        <td> San Bendetto </td>
+                        <td> San Benedetto </td>
                         <td> A lively residential area known for its large municipal market, where visitors can discover local food and
                             Sardinian products. It also has shops, cafés and everyday services. </td>
                         <td> Local atmosphere, food market, shops and useful services </td>
@@ -144,7 +193,7 @@
                     </tr>
                 </table>
             </div>
-            <div class = "accomodation-cards">
+            <div class = "accommodation-cards">
                 <div class = "official-tourism-website">
                     <h4> Official Cagliari Tourism Website</h4>
                     <p> Use the official city tourism website to explore all the accommodation options in Cagliari, including hotels,
@@ -257,8 +306,8 @@
                             Selargius, Quartu Sant'Elena and Quartucciu. To plan a journey, passengers can use Google Maps or the official CTM BusFinder app. BusFinder
                             provides route planning, real-time information about bus arrivals, timetables and nearby stops. The CTM website and app also allow users to
                             consult the routes and stops served by each bus line. For a complete overview of the network, visitors can consult the official
-                            <a href ="https://www.ctmcagliari.it//wp-content/uploads/mappa_della_rete.pdf"> CTM network map</a>, while to see the stops for every line and the
-                            lates news about possible route deviations, they can consult the <a href = "https://www.ctmcagliari.it/linee/">official CTM website</a>.</p>
+                            <a href ="https://www.ctmcagliari.it/wp-content/uploads/mappa_della_rete.pdf"> CTM network map</a>, while to see the stops for every line and the
+                            latest news about possible route deviations, they can consult the <a href = "https://www.ctmcagliari.it/linee/">official CTM website</a>.</p>
                     </details>
                     <details>
                         <summary>Tickets and fares</summary>
@@ -405,7 +454,7 @@
                             <li>Marina Piccola</li>
                             <li>Piazza Repubblica (Metro station)</li>
                         </ul>
-                        <p> Find more locations and inforation in the <a href = "https://cagliariturismo.comune.cagliari.it/en/taxonomy/term/110">Cagliari Tourism public toilets page</a></p>
+                        <p> Find more locations and infomration in the <a href = "https://cagliariturismo.comune.cagliari.it/en/taxonomy/term/110">Cagliari Tourism public toilets page</a></p>
                 </div>
                 <div class = "tourist-services-column">
                     <h3> Luggage Storage </h3>

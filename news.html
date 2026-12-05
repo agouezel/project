@@ -5,18 +5,67 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Cagliari – News</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Lato:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="images/favicon.jpg">
 </head>
 <body>
     <header class="site-header">
         <h1><a href="index.html">Cagliari</a></h1>
         <nav>
             <ul>
-                <li><a href="index.html">Welcome</a></li>
-                <li><a href="news.html">News</a></li>
-                <li><a href="history.html">History</a></li>
-                <li><a href="sightseeing.html">Sightseeing</a></li>
-                <li><a href="services.html">Services</a></li>
-                <li><a href="contact.html">Contact</a></li>
+                <li class="dropdown">
+                    <a href="index.html">Welcome</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="index.html#intro">Welcome to Cagliari</a></li>
+                        <li><a href="index.html#gallery">Gallery</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="news.html">News</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="news.html#news">Latest news</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="history.html">History</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="history.html#timeline">History of the city of Cagliari</a></li>
+                        <li><a href="history.html#santefisio">Sant'Efisio</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="sightseeing.html">Sightseeing</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="sightseeing.html#castello">Castello</a></li>
+                        <li><a href="sightseeing.html#bastione">Bastione</a></li>
+                        <li><a href="sightseeing.html#amphitheatre">Roman Amphitheatre</a></li>
+                        <li><a href="sightseeing.html#marina">Marina District and Via Roma</a></li>
+                        <li><a href="sightseeing.html#poetto">Poetto Beach</a></li>
+                        <li><a href="sightseeing.html#molentargius">Park of Molentargius-Saline</a></li>
+                        <li><a href="sightseeing.html#daytrips">Day trips from Cagliari</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="services.html">Services</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="services.html#accomodation">Accomodation</a></li>
+                        <li><a href="services.html#food">Restaurants and Local Food</a></li>
+                        <li><a href="services.html#transport">Public transport</a></li>
+                        <li><a href="services.html#services">Tourist and Local Services</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="contact.html">Contact</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="contact.html#emergency">Emergency &amp; Health</a></li>
+                        <li><a href="contact.html#institutions">Institutions &amp; Local Services</a></li>
+                        <li><a href="contact.html#message">Send Us a Message</a></li>
+                        <li><a href="contact.html#faq">Frequently Asked Questions</a></li>
+
+                    </ul>
+                </li>
             </ul>
         </nav>
     </header>
@@ -27,7 +76,7 @@
             <p>What is happening in Cagliari last month ?</p>
 
             <article class="news-card">
-                <img src="images/news2.webp" alt="">
+                <img src="images/news2.webp" alt="Cagliari vs Milan football match">
                 <div class="news-text">
                     <h3>Sports event: Cagliari Vs AC Milan</h3>
                     <time datetime="2026-11-30">30 November 2026</time>
@@ -53,7 +102,7 @@
             </article>
 
             <article class="news-card">
-                <img src="images/news3.jpg" alt="">
+                <img src="images/news3.jpg" alt="Christmas Markets in Cagliari">
                 <div class="news-text">
                     <h3>The Launch of "Dicembre Cagliaritano"</h3>
                     <time datetime="2026-11-27">27 November 2026</time>
@@ -79,7 +128,7 @@
                 </div>
             </article>
             <article class="news-card">
-                <img src="images/news4.webp" alt="">
+                <img src="images/news4.webp" alt="European Jazz Expo logo">
                 <div class="news-text">
                     <h3>European Jazz Expo 2026: Cagliari, the Capital of Music</h3>
                      <time datetime="2026-11-26/2026-11-29">26 November – 29 November 2026</time>
@@ -103,7 +152,7 @@
                 </div>
             </article>
             <article class="news-card">
-                <img src="images/news1.webp" alt="">
+                <img src="images/news1.webp" alt="Ballet dancers">
                 <div class="news-text">
                     <h3>The Roland Petit Exhibition</h3>
                     <time datetime="2026-11-05/2026-11-12">5 November – 12 November 2026</time>
@@ -124,7 +173,7 @@
                 </div>
             </article>
             <article class="news-card">
-                <img src="images/news5.jpg" alt="">
+                <img src="images/news5.jpg" alt="Festival Scienza Logo">
                 <div class="news-text">
                     <h3>Cagliari FestivalScienza: A Bridge Between Man and Science</h3>
                     <time datetime="2026-11-05/2026-11-10">5 November – 10 November 2026</time>
@@ -152,6 +201,12 @@
         </section>
 
         <div class="sidebar">
+            <aside class="events-legend">
+                <span><i class="legend-sport"></i>Sport</span>
+                <span><i class="legend-entertainment"></i>Music &amp; Entertainment</span>
+                <span><i class="legend-culture"></i>Culture &amp; Exhibitions</span>
+                <span><i class="legend-food"></i>Food &amp; Markets</span>
+            </aside>
 
             <aside class="events">
                 <h2>Upcoming &amp; Ongoing Events</h2>
@@ -212,7 +267,7 @@
                         <p>Major historic squares: Piazza Yenne, Piazza San Giacomo, and Piazza Santa Croce</p>
                     </li>
                     <li data-category="sport">
-                        <time datetime="2027-01-11">11 Jan 2026</time>
+                        <time datetime="2027-01-11">11 Jan 2027</time>
                         <h3>Cagliari vs Sassuolo</h3>
                         <p>Serie A football match</p>
                     </li>
